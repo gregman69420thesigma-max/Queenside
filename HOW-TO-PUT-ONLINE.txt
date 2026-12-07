@@ -1,0 +1,36 @@
+QUEENSIDE WEBSITE 1.8.0 - your own copy, no Claude needed
+
+This folder is the whole Queenside app as a website. Once it's online at
+your own web address:
+  - finding games by chess.com / lichess username works on your phone
+  - online rooms (play a friend with a code + password) work on your phone
+  - Stockfish is included, and after your first visit the app works
+    fully offline (reviews, coach, bot, practice) - even with no signal
+  - "Install for PC" on that site downloads the Windows app
+
+PUT IT ONLINE (free, about 5 minutes, needs an https web address):
+
+Option A - Netlify Drop
+  1. On a computer, go to https://app.netlify.com/drop
+  2. Drag this whole folder (the one with index.html in it) onto the page.
+  3. Make a free account when it asks, so the site stays up.
+  4. You get an address like https://something.netlify.app
+
+Option B - GitHub Pages
+  1. Make a free GitHub account and a new public repository.
+  2. "Add file" > "Upload files", drag in everything in this folder
+     (including the engine folder), then "Commit changes".
+  3. Settings > Pages > Branch: main > Save.
+  4. After a minute your site is at https://yourname.github.io/reponame/
+
+ON YOUR IPHONE:
+  1. Open your site's address in Safari.
+  2. Wait for the page to finish loading once (this saves it for offline).
+  3. Share > Add to Home Screen > Add. It gets the Queenside queen icon.
+
+UPDATING: replace the files with a newer version of this folder. The app
+picks up the new version next time it's opened with internet.
+
+Stockfish: includes Stockfish 19 (stockfish.js), free software under the
+GNU GPL v3. Source: https://github.com/nmrugg/stockfish.js and
+https://github.com/official-stockfish/Stockfish
